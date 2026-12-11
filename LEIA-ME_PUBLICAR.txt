@@ -1,0 +1,30 @@
+MAJOR TURISMO - COMO PUBLICAR O SITE
+
+1) HOSPEDAGEM GRATUITA (NETLIFY)
+- Descompacte este .zip no computador (vai virar a pasta "site-major").
+- Acesse app.netlify.com/drop e crie uma conta gratuita (pode entrar com o Google).
+- Arraste a PASTA inteira para a área indicada na página.
+- Em alguns segundos o site estará no ar num endereço provisório (algo.netlify.app).
+- Em "Site configuration > Change site name", troque para algo como: majorturismo
+
+2) DOMINIO (REGISTRO.BR)
+- Em registro.br, pesquise e registre o domínio (sugestão: majorturismo.com.br), no CNPJ da empresa.
+- No Netlify: "Domain management > Add a domain" e digite o domínio comprado.
+- No Registro.br, abra o domínio > DNS > "Configurar zona DNS" (modo avançado) e crie:
+    Tipo A      | Nome: (vazio)  | Valor: 75.2.60.5
+    Tipo CNAME  | Nome: www      | Valor: SEU-SITE.netlify.app
+- Volte ao Netlify e clique em "Verify". O cadeado (HTTPS) é ativado sozinho.
+- A propagação pode levar algumas horas (até 1 dia).
+
+3) RASTREAMENTO (ANTES DE RODAR ANÚNCIOS)
+- Abra o arquivo index.html num editor de texto (Bloco de Notas serve).
+- Procure "GOOGLE ANALYTICS 4": troque G-XXXXXXXXXX pelo ID do GA4 e apague as linhas <!-- e -->.
+- Procure "PIXEL DA META": troque 000000000000000 pelo ID do Pixel e apague as linhas <!-- e -->.
+- Os cliques nos botões de WhatsApp já enviam o evento "Contact" (Meta) e "whatsapp_click" (GA4),
+  com a seção do site em que a pessoa clicou.
+- Salve e arraste a pasta de novo no Netlify (Deploys > arrastar pasta) para atualizar.
+
+4) DEPOIS DE NO AR
+- Google Search Console: adicionar o domínio e enviar para indexação.
+- Perfil da Empresa no Google: colocar o link do site.
+- Instagram (bio), assinatura das propostas e e-mail.
